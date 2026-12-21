@@ -1,0 +1,14 @@
+# Recorded pgAdmin results. Timing rows: median, minimum, maximum (ms).
+calculate = [348.698, 339.824, 368.415]
+history = [0.058, 0.016, 0.708]
+online = [0.037, 0.010, 0.388]
+direct = [6715.905, 6627.854, 6804.918]
+batch = [347.843, 331.879, 384.070]
+backfill_ms = 8127.631
+vectors = 36285
+payload_bytes = 6875088
+
+[allocated]
+feature_history = 21225472
+feature_online = 10723328
+materializations = 24576

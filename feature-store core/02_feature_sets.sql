@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS fs.feature_sets (
+    set_id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    name TEXT NOT NULL UNIQUE,
+    entity TEXT NOT NULL,
+    description TEXT
+);
